@@ -19,13 +19,13 @@ I am interested in **Medical AI, Computer Vision, 3D Vision, Natural Language Pr
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hungle2006/AppDockCompiler">
-        <img src="./profile/cards/appdockcompiler.svg" width="100%" alt="AppDockCompiler" />
+      <a href="https://github.com/hungle2006/AI-powered-writing-office-for-journalism">
+        <img src="./profile/cards/ai-powered-writing-office-for-journalism.svg" width="100%" alt="AI-powered-writing-office-for-journalism" />
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hungle2006/AI-powered-writing-office-for-journalism">
-        <img src="./profile/cards/ai-powered-writing-office-for-journalism.svg" width="100%" alt="AI-powered-writing-office-for-journalism" />
+      <a href="https://github.com/hungle2006/AppDockCompiler">
+        <img src="./profile/cards/appdockcompiler.svg" width="100%" alt="AppDockCompiler" />
       </a>
     </td>
   </tr>
