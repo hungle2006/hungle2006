@@ -19,8 +19,8 @@ I am interested in **Medical AI, Computer Vision, 3D Vision, Natural Language Pr
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hungle2006/pulsar-workbench">
-        <img src="./profile/cards/pulsar-workbench.svg" width="100%" alt="pulsar-workbench" />
+      <a href="https://github.com/hungle2006/Video_Thuyen-s_Office">
+        <img src="./profile/cards/video-thuyen-s-office.svg" width="100%" alt="Video_Thuyen-s_Office" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -31,8 +31,8 @@ I am interested in **Medical AI, Computer Vision, 3D Vision, Natural Language Pr
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hungle2006/Video_Thuyen-s_Office">
-        <img src="./profile/cards/video-thuyen-s-office.svg" width="100%" alt="Video_Thuyen-s_Office" />
+      <a href="https://github.com/hungle2006/pulsar-workbench">
+        <img src="./profile/cards/pulsar-workbench.svg" width="100%" alt="pulsar-workbench" />
       </a>
     </td>
     <td width="50%" valign="top">
